@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import json; data=json.load(open(r''''C:\\Users\\HP\\.claude-worktrees\\dsc_2025\\romantic-chatelet\\scenario\\scenario1\\scenario1_loras_umap_baseline.ipynb'''')); cell=[c for c in data[''''cells''''] if c[''''id'''']==''''c72904a0''''][0]; print(''''''''.join(cell[''''source'''']))\")",
+      "Bash(python create_comprehensive_scenarios.py:*)",
+      "Bash(python -u:*)",
+      "Bash(iconv:*)",
+      "Bash(python -c:*)",
+      "Bash(python generate_main_notebook.py:*)",
+      "Bash(python:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
