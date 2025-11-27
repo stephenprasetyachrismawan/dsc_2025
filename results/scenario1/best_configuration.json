@@ -1,0 +1,25 @@
+{
+    "scenario": "Scenario 1: LoRAS-UMAP Baseline",
+    "best_classifier": "Gradient Boosting",
+    "best_method": "SMOTE",
+    "metrics": {
+        "F1-Score": 0.9655172413793104,
+        "Balanced Accuracy": 0.9327586206896552,
+        "AUPRC": 0.9940775789515769,
+        "ROC-AUC": 0.9827586206896552,
+        "MCC": 0.8655172413793103
+    },
+    "loras_umap_params": {
+        "n_neighbors": 15,
+        "min_dist": 0.1,
+        "n_components": 2,
+        "k_neighbors": 5,
+        "sampling_strategy": "auto",
+        "noise_scale": 0.01
+    },
+    "data_split": {
+        "train_samples": 156,
+        "test_samples": 39,
+        "test_ratio": 0.2
+    }
+}
